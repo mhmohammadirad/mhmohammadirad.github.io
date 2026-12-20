@@ -1,71 +1,67 @@
-# [Start Bootstrap - Resume](https://startbootstrap.com/template-overviews/resume/)
+# Mohammad Rad — Personal Portfolio
 
-[Resume](https://startbootstrap.com/template-overviews/resume/) is a resume and CV theme for [Bootstrap](http://getbootstrap.com/) created by [Start Bootstrap](http://startbootstrap.com/). This theme features a fixed sidebar with content sections to build a simple, yet elegant resume.
+A static personal portfolio for Mohammad Rad, a Data Engineer at Nokia with experience in data engineering, industrial analytics, and applied machine learning.
 
-## Preview
+The site uses the Bootstrap 4 resume template structure with a custom dark theme and responsive project cards.
 
-[![Resume Preview](https://startbootstrap.com/assets/img/templates/resume.jpg)](https://blackrockdigital.github.io/startbootstrap-resume/)
+## View the portfolio
 
-**[View Live Preview](https://blackrockdigital.github.io/startbootstrap-resume/)**
+- Live portfolio: https://mhmohammadirad.github.io/
+- LinkedIn: https://www.linkedin.com/in/mohammadrad/
+- GitHub: https://github.com/mhmohammadirad
 
-## Status
+## Project structure
 
-[![GitHub license](https://img.shields.io/badge/license-MIT-blue.svg)](https://raw.githubusercontent.com/BlackrockDigital/startbootstrap-resume/master/LICENSE)
-[![npm version](https://img.shields.io/npm/v/startbootstrap-resume.svg)](https://www.npmjs.com/package/startbootstrap-resume)
-[![Build Status](https://travis-ci.org/BlackrockDigital/startbootstrap-resume.svg?branch=master)](https://travis-ci.org/BlackrockDigital/startbootstrap-resume)
-[![dependencies Status](https://david-dm.org/BlackrockDigital/startbootstrap-resume/status.svg)](https://david-dm.org/BlackrockDigital/startbootstrap-resume)
-[![devDependencies Status](https://david-dm.org/BlackrockDigital/startbootstrap-resume/dev-status.svg)](https://david-dm.org/BlackrockDigital/startbootstrap-resume?type=dev)
+- `index.html` — page content, navigation, profile, experience, education, skills, projects, and honors
+- `css/resume.css` — readable compiled stylesheet
+- `css/resume.min.css` — stylesheet loaded by the browser
+- `scss/` — editable Sass source files
+- `img/profile.jpg` — profile image
+- `favicon.svg` — minimal MR browser-tab icon
+- `js/` — navigation and scrolling behavior
+- `vendor/` — local Bootstrap, jQuery, Font Awesome, Devicons, and Simple Line Icons files
 
-## Download and Installation
+## Local preview
 
-To begin using this template, choose one of the following options to get started:
-* [Download the latest release on Start Bootstrap](https://startbootstrap.com/template-overviews/resume/)
-* Install via npm: `npm i startbootstrap-resume`
-* Clone the repo: `git clone https://github.com/BlackrockDigital/startbootstrap-resume.git`
-* [Fork, Clone, or Download on GitHub](https://github.com/BlackrockDigital/startbootstrap-resume)
+Open `index.html` directly in a browser, or run a local static server:
 
-## Usage
+```bash
+python3 -m http.server 8000
+```
 
-### Basic Usage
+Then visit `http://localhost:8000`.
 
-After downloading, simply edit the HTML and CSS files included with the template in your favorite text editor to make changes. These are the only files you need to worry about, you can ignore everything else! To preview the changes you make to the code, you can open the `index.html` file in your web browser.
+## Styling
 
-### Advanced Usage
+The browser loads `css/resume.min.css`. When editing Sass files, rebuild the compiled and minified stylesheets so the browser-facing files stay synchronized.
 
-After installation, run `npm install` and then run `gulp dev` which will open up a preview of the template in your default browser, watch for changes to core template files, and live reload the browser when changes are saved. You can view the `gulpfile.js` to see which tasks are included with the dev environment.
+The project includes the original Gulp workflow:
 
-#### Gulp Tasks
+```bash
+npm install
+gulp
+```
 
-- `gulp` the default task that builds everything
-- `gulp dev` browserSync opens the project in your default browser and live reloads when changes are made
-- `gulp sass` compiles SCSS files into CSS
-- `gulp minify-css` minifies the compiled CSS file
-- `gulp minify-js` minifies the themes JS file
-- `gulp copy` copies dependencies from node_modules to the vendor directory
+The current styling is maintained in:
 
-## Bugs and Issues
+- `scss/_global.scss` — page typography, text, and background colors
+- `scss/_bootstrap-overrides.scss` — navigation and link colors
+- `scss/_resume-item.scss` — sections and project cards
+- `scss/_variables.scss` — primary color token
 
-Have a bug or an issue with this template? [Open a new issue](https://github.com/BlackrockDigital/startbootstrap-resume/issues) here on GitHub or leave a comment on the [template overview page at Start Bootstrap](http://startbootstrap.com/template-overviews/resume/).
+## Updating content
 
-## Custom Builds
+Most portfolio content is maintained directly in `index.html`.
 
-You can hire Start Bootstrap to create a custom build of any template, or create something from scratch using Bootstrap. For more information, visit the **[custom design services page](https://startbootstrap.com/bootstrap-design-services/)**.
+To add another project, copy one of the existing `<article class="project-card">` blocks and update:
 
-## About
+- Project title
+- Description
+- Technology tags
+- GitHub link
 
-Start Bootstrap is an open source library of free Bootstrap templates and themes. All of the free templates and themes on Start Bootstrap are released under the MIT license, which means you can use them for any purpose, even for commercial projects.
+Keep project descriptions and links factual and supported by the corresponding repository or CV.
 
-* https://startbootstrap.com
-* https://twitter.com/SBootstrap
+## License
 
-Start Bootstrap was created by and is maintained by **[David Miller](http://davidmiller.io/)**, Owner of [Blackrock Digital](http://blackrockdigital.io/).
-
-* http://davidmiller.io
-* https://twitter.com/davidmillerskt
-* https://github.com/davidtmiller
-
-Start Bootstrap is based on the [Bootstrap](http://getbootstrap.com/) framework created by [Mark Otto](https://twitter.com/mdo) and [Jacob Thorton](https://twitter.com/fat).
-
-## Copyright and License
-
-Copyright 2013-2017 Blackrock Digital LLC. Code released under the [MIT](https://github.com/BlackrockDigital/startbootstrap-resume/blob/gh-pages/LICENSE) license.
+The original template is based on Start Bootstrap Resume and is released under the MIT License. See `LICENSE`.
